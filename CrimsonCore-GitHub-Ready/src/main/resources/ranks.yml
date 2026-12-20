@@ -1,0 +1,61 @@
+groups:
+  member:
+    prefix: "&#A0A0B0[ᴍᴇᴍʙᴇʀ] "
+    weight: 1
+    inheritance: []
+    permissions:
+      - "crimsoncore.selector"
+      - "crimsonessentials.spawn"
+      - "crimsonessentials.home"
+      - "crimsonessentials.warp"
+      - "crimsonessentials.tpa"
+      - "crimsonessentials.balance"
+      - "crimsonessentials.pay"
+      - "crimsonessentials.kit"
+  vip:
+    prefix: "&#38D399[ᴠɪᴘ] "
+    weight: 10
+    inheritance: ["member"]
+    permissions:
+      - "crimsonessentials.home.vip"
+      - "crimsonessentials.workbench"
+      - "crimsonessentials.nick"
+  crimson:
+    prefix: "&#FF1E42[ᴄʀɪᴍꜱᴏɴ] "
+    weight: 20
+    inheritance: ["vip"]
+    permissions:
+      - "crimsonessentials.fly"
+      - "crimsonessentials.enderchest"
+      - "crimsonessentials.hat"
+  mod:
+    prefix: "&#FF6B35[ᴍᴏᴅ] "
+    weight: 50
+    inheritance: ["crimson"]
+    permissions:
+      - "crimsonessentials.kick"
+      - "crimsonessentials.mute"
+      - "crimsonessentials.unmute"
+      - "crimsonessentials.jail"
+      - "crimsonessentials.vanish"
+      - "crimsonessentials.invsee"
+  admin:
+    prefix: "&#FFB800[ᴀᴅᴍɪɴ] "
+    weight: 90
+    inheritance: ["mod"]
+    permissions:
+      - "crimsoncore.admin"
+      - "crimsoncore.clearlag"
+      - "crimsoncore.announce"
+      - "crimsoncore.lobby.bypass"
+      - "crimsonessentials.ban"
+      - "crimsonessentials.tempban"
+      - "crimsonessentials.unban"
+      - "crimsonessentials.eco"
+  owner:
+    prefix: "&#FF1E42&l[ᴏᴡɴᴇʀ] &r"
+    weight: 100
+    inheritance: ["admin"]
+    permissions:
+      - "crimsoncore.*"
+      - "crimsonessentials.*"

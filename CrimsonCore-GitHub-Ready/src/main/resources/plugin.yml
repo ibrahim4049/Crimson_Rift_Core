@@ -1,0 +1,48 @@
+name: CrimsonCore
+version: 1.0.0
+main: cloud.crimsonrift.core.CrimsonCore
+api-version: '1.21'
+author: ibrahim4049
+description: Unified Lobby/GUI, Ranks & Permissions, and Server Automation core for Crimson Rift.
+
+commands:
+  core:
+    description: CrimsonCore admin command
+    usage: /core <reload|info>
+    permission: crimsoncore.admin
+  selector:
+    description: Open the Crimson Rift Server Selector menu
+    aliases: [menu, servers, modes]
+    permission: crimsoncore.selector
+  rank:
+    description: Manage ranks and player permissions
+    usage: /rank <set|create|del|addperm|delperm|list|info>
+    permission: crimsoncore.rank
+  clearlag:
+    description: Trigger or inspect ClearLag entity cleanup
+    aliases: [cl, lagg]
+    usage: /clearlag [run]
+    permission: crimsoncore.clearlag
+  announce:
+    description: Send a branded server announcement
+    aliases: [ann]
+    usage: /announce <message>
+    permission: crimsoncore.announce
+
+permissions:
+  crimsoncore.*:
+    description: All CrimsonCore permissions
+    default: op
+    children:
+      crimsoncore.admin: true
+      crimsoncore.selector: true
+      crimsoncore.rank: true
+      crimsoncore.clearlag: true
+      crimsoncore.announce: true
+      crimsoncore.lobby.bypass: true
+  crimsoncore.selector: { default: true }
+  crimsoncore.admin: { default: op }
+  crimsoncore.rank: { default: op }
+  crimsoncore.clearlag: { default: op }
+  crimsoncore.announce: { default: op }
+  crimsoncore.lobby.bypass: { default: op }
