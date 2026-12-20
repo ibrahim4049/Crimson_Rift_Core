@@ -13,7 +13,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public class RedeemPoller {
-    private static final Pattern CMD_PATTERN = Pattern.compile("\"command\"\s*:\s*\"([^\"]+)\"");
+    private static final Pattern CMD_PATTERN = Pattern.compile("\"command\"\\s*:\\s*\"([^\"]+)\"");
     private final CrimsonCore plugin;
     private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5)).build();
     private BukkitTask task;
