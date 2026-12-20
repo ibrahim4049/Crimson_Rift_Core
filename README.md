@@ -17,7 +17,7 @@ A lightweight, zero-dependency core plugin built from scratch for <b>Crimson Rif
 
 <ul>
 <li>🧭 <b>Lobby &amp; GUI Core</b> — Server Selector compass &amp; GUI menu (<code>/selector</code>, <code>/menu</code>), lobby protection (break/place/PvP/damage/hunger/drop/pickup), custom server MOTD, join/quit messages, and a rotating BossBar.</li>
-<li>👑 <b>Ranks &amp; Permissions Core</b> — Lightweight YAML rank groups (<code>ranks.yml</code>) synced with the Crimson Rift Discord role hierarchy, inheritance, hex prefixes, live <code>PermissionAttachment</code>, TAB list names, and optional chat formatting.</li>
+<li>👑 <b>Ranks &amp; Permissions Core</b> — Lightweight YAML rank groups (<code>ranks.yml</code>) with inheritance, hex prefixes, live <code>PermissionAttachment</code>, TAB list names, and optional chat formatting.</li>
 <li>⚙️ <b>Server Automation Core</b> — Scheduled ClearLag entity cleanup with countdown warnings, rotating server announcements, and an async <b>Redeem Queue Poller</b> for <code>crimson-rift.vercel.app</code> rewards.</li>
 </ul>
 
@@ -90,74 +90,60 @@ A lightweight, zero-dependency core plugin built from scratch for <b>Crimson Rif
 </tbody>
 </table>
 
-<h2>✦ Ranks Hierarchy (Synced with Discord)</h2>
+<h2>✦ Ranks Hierarchy (<code>ranks.yml</code>)</h2>
 
 <table width="100%">
 <thead>
 <tr>
-<th align="left">Rank ID</th>
-<th align="left">Display Prefix</th>
-<th align="left">Color</th>
+<th align="left">Group Name (ID)</th>
+<th align="left">Display Name</th>
 <th align="left">Weight</th>
-<th align="left">Key Perks / Access</th>
+<th align="left">Type</th>
+<th align="left">Color</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>owner</code></td>
-<td><b>✦ Owner</b></td>
-<td><code>#FF1E42</code></td>
+<td><b>Owner</b></td>
 <td>100</td>
-<td>Full access (<code>crimsoncore.</code>, <code>crimsonessentials.</code>)</td>
+<td>Staff</td>
+<td><code>#FF1E42</code></td>
 </tr>
 <tr>
 <td><code>admin</code></td>
-<td><b>✦ Admin</b></td>
-<td><code>#FF6B35</code></td>
+<td><b>Admin</b></td>
 <td>90</td>
-<td>Core admin, ClearLag, announcements, bans, <code>/eco</code>, warps, kits, signs</td>
+<td>Staff</td>
+<td><code>#FF6B35</code></td>
 </tr>
 <tr>
-<td><code>moderator</code></td>
-<td><b>✧ Moderator</b></td>
-<td><code>#FFB800</code></td>
-<td>70</td>
-<td>Kick, tempban, jail, vanish, invsee, tp/tphere</td>
-</tr>
-<tr>
-<td><code>helper</code></td>
-<td><b>✧ Helper</b></td>
-<td><code>#38D399</code></td>
-<td>50</td>
-<td>Mute/unmute, seen, whois, near</td>
-</tr>
-<tr>
-<td><code>buyer</code></td>
-<td><b>✦ Store Buyer</b></td>
-<td><code>#FFB800</code></td>
+<td><code>riftlord</code></td>
+<td><b>Riftlord</b></td>
 <td>30</td>
-<td>Paid store perks: <code>/fly</code>, <code>/anvil</code>, <code>/repair</code>, <code>/ptime</code>, <code>/pweather</code></td>
+<td>Player / Top Temp Rank</td>
+<td><code>#FFB800</code></td>
 </tr>
 <tr>
-<td><code>booster</code></td>
-<td><b>✦ Booster</b></td>
-<td><code>#F47FFF</code></td>
-<td>25</td>
-<td>Server booster perks: <code>/nick</code>, <code>/enderchest</code>, VIP home limit</td>
+<td><code>crimson</code></td>
+<td><b>Crimson</b></td>
+<td>20</td>
+<td>Player / Mid Temp Rank</td>
+<td><code>#FF1E42</code></td>
 </tr>
 <tr>
-<td><code>verified</code></td>
-<td><b>✦ Verified</b></td>
-<td><code>#38D399</code></td>
-<td>15</td>
-<td><code>member</code> permissions + <code>/hat</code></td>
+<td><code>ember</code></td>
+<td><b>Ember</b></td>
+<td>10</td>
+<td>Player / Starter Temp Rank</td>
+<td><code>#FF6B35</code></td>
 </tr>
 <tr>
-<td><code>member</code></td>
-<td><b>✧ Member</b></td>
-<td><code>#A0A0B0</code></td>
+<td><code>default</code></td>
+<td><b>(Drifter)</b></td>
 <td>1</td>
-<td>Default player group: selector, spawn, home, warp, tpa, economy, kits, mail</td>
+<td>Normal Player</td>
+<td><code>#A0A0B0</code></td>
 </tr>
 </tbody>
 </table>
