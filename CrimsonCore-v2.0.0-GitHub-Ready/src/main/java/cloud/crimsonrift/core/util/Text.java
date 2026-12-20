@@ -9,7 +9,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public final class Text {
-    private static final Pattern DURATION_PATTERN = Pattern.compile("(\d+)(mo|[smhdw])", Pattern.CASE_INSENSITIVE);
+    private static final Pattern DURATION_PATTERN = Pattern.compile("(\\d+)(mo|[smhdw])", Pattern.CASE_INSENSITIVE);
     private static final LegacyComponentSerializer SERIALIZER = LegacyComponentSerializer.builder()
             .character('&').hexColors().useUnusualXRepeatedCharacterHexFormat().build();
 
