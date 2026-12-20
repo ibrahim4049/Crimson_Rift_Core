@@ -21,10 +21,17 @@ jobs:
           cache: 'maven'
 
       - name: Build JAR with Maven
-        run: mvn -B package --file pom.xml
+        run: |
+          POM=$(find . -name pom.xml -print -quit)
+          if [ -z "$POM" ]; then
+            echo "ERROR: No pom.xml found anywhere in this repo!"
+            exit 1
+          fi
+          echo "Found POM at: $POM"
+          mvn -B package --file "$POM"
 
       - name: Upload CrimsonCore JAR
         uses: actions/upload-artifact@v4
         with:
           name: CrimsonCore-1.0.0
-          path: target/CrimsonEssentials-*.jar
+          path: "**/target/CrimsonCore-*.jar"
