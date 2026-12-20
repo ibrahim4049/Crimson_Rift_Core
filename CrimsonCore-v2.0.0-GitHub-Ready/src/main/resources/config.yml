@@ -1,0 +1,94 @@
+# CrimsonCore v2.0.0 Configuration
+prefix: "&#FF1E42&l✦ ᴄʀɪᴍꜱᴏɴᴄᴏʀᴇ &#A0A0B0» &r"
+
+database:
+  file: "data.db"
+
+lobby:
+  worlds:
+    - "lobby"
+  protect-break-place: true
+  protect-pvp: true
+  protect-damage: true
+  protect-hunger: true
+  protect-drop-pickup: true
+  give-selector-compass: true
+  compass-slot: 4
+  compass-name: "&#FF1E42&l✦ ꜱᴇʀᴠᴇʀ ꜱᴇʟᴇᴄᴛᴏʀ &7(Right-Click)"
+
+motd:
+  enabled: true
+  line1: "&#FF1E42&l✦ ᴄʀɪᴍꜱᴏɴ ʀɪꜰᴛ &#A0A0B0| &#FFB800ꜱᴜʀᴠɪᴠᴀʟ • ʟɪꜰᴇꜱᴛᴇᴀʟ • ᴘᴠᴘ • ʙᴇᴅᴡᴀʀꜱ"
+  line2: "&#A0A0B0Website: &#38D399crimson-rift.vercel.app &#A0A0B0• &#FF6B35Paper 1.21.11"
+
+join-quit:
+  enabled: true
+  join-message: "&#38D399[+] &f%player% &#A0A0B0joined the realm."
+  quit-message: "&#FF1E42[-] &f%player% &#A0A0B0left the realm."
+  first-join-message: "&#FFB800✦ Welcome &f%player% &#FFB800to &#FF1E42&lCrimson Rift&#FFB800!"
+
+bossbar:
+  enabled: true
+  interval-seconds: 12
+  messages:
+    - "&#FF1E42&l✦ ᴄʀɪᴍꜱᴏɴ ʀɪꜰᴛ &#A0A0B0— &#FFB800Claim daily rewards at crimson-rift.vercel.app"
+    - "&#FF6B35&l✦ ꜱᴛᴏʀᴇ &#A0A0B0— &#38D399bKash • Nagad • Card • PayPal supported!"
+    - "&#38D399&l✦ ᴍᴏᴅᴇꜱ &#A0A0B0— &fUse the compass or &#FFB800/selector &fto switch worlds!"
+
+selector:
+  title: "&#FF1E42&l✦ ꜱᴇʟᴇᴄᴛ ɢᴀᴍᴇᴍᴏᴅᴇ ✦"
+  size: 27
+  items:
+    survival:
+      slot: 10
+      material: GRASS_BLOCK
+      name: "&#38D399&lꜱᴜʀᴠɪᴠᴀʟ"
+      lore: ["&#A0A0B0Classic survival adventure.", "&#FFB800Click to join!"]
+      command: "mv tp %player% survival"
+    lifesteal:
+      slot: 12
+      material: NETHER_STAR
+      name: "&#FF1E42&lʟɪꜰᴇꜱᴛᴇᴀʟ"
+      lore: ["&#A0A0B0Steal hearts & dominate.", "&#FFB800Click to join!"]
+      command: "mv tp %player% lifesteal"
+    pvp:
+      slot: 14
+      material: DIAMOND_SWORD
+      name: "&#FF6B35&lᴘᴠᴘ ᴀʀᴇɴᴀ"
+      lore: ["&#A0A0B0Fight in the valley arena.", "&#FFB800Click to join!"]
+      command: "mv tp %player% pvp"
+    bedwars:
+      slot: 16
+      material: RED_BED
+      name: "&#FFB800&lʙᴇᴅᴡᴀʀꜱ"
+      lore: ["&#A0A0B0Protect your bed & rush!", "&#FFB800Click to join!"]
+      command: "bw join arena1 %player%"
+
+ranks:
+  default-rank: "default"
+  expiry-check-seconds: 30
+  format-chat: true
+  chat-format: "%prefix%&f%player% &#A0A0B0» &f%message%"
+  update-tab-name: true
+
+clearlag:
+  enabled: true
+  interval-seconds: 300
+  remove-items: true
+  remove-hostile-mobs: true
+  keep-named-mobs: true
+  warn-at-seconds: [60, 10, 3]
+
+announcements:
+  enabled: true
+  interval-seconds: 180
+  messages:
+    - "&#FF1E42&l✦ &#A0A0B0Visit our web store: &#38D399https://crimson-rift.vercel.app/store"
+    - "&#FFB800&l✦ &#A0A0B0Claim your free daily reward at &#38D399https://crimson-rift.vercel.app/redeem"
+    - "&#FF6B35&l✦ &#A0A0B0Need help? Open a ticket on Discord or use our website Live Support!"
+
+redeem-poller:
+  enabled: false
+  poll-interval-seconds: 30
+  endpoint-url: "https://crimson-rift.vercel.app/api/queue"
+  secret-token: "CHANGE_ME_SECRET"

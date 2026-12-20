@@ -1,0 +1,98 @@
+# CrimsonCore v2.0.0 Ranks & Permissions
+groups:
+  default:
+    prefix: "&#A0A0B0[ᴅʀɪꜰᴛᴇʀ] "
+    weight: 1
+    inheritance: []
+    permissions:
+      - "crimsoncore.selector"
+      - "crimsonessentials.spawn"
+      - "crimsonessentials.home"
+      - "crimsonessentials.warp"
+      - "crimsonessentials.tpa"
+      - "crimsonessentials.tpahere"
+      - "crimsonessentials.back"
+      - "crimsonessentials.balance"
+      - "crimsonessentials.baltop"
+      - "crimsonessentials.pay"
+      - "crimsonessentials.kit"
+      - "crimsonessentials.msg"
+      - "crimsonessentials.mail"
+      - "crimsonessentials.afk"
+      - "crimsonessentials.workbench"
+      - "crimsonessentials.trash"
+      - "crimsonessentials.signs.use"
+
+  ember:
+    prefix: "&#FF6B35[ᴇᴍʙᴇʀ] "
+    weight: 10
+    inheritance: ["default"]
+    permissions:
+      - "crimsonessentials.hat"
+      - "crimsonessentials.nick"
+      - "crimsonessentials.home.vip"
+
+  crimson:
+    prefix: "&#FF1E42[ᴄʀɪᴍꜱᴏɴ] "
+    weight: 20
+    inheritance: ["ember"]
+    permissions:
+      - "crimsonessentials.enderchest"
+      - "crimsonessentials.repair"
+      - "crimsonessentials.ptime"
+      - "crimsonessentials.pweather"
+
+  riftlord:
+    prefix: "&#FFB800[ʀɪꜰᴛʟᴏʀᴅ] "
+    weight: 30
+    inheritance: ["crimson"]
+    permissions:
+      - "crimsonessentials.fly"
+      - "crimsonessentials.anvil"
+      - "crimsonessentials.repair.all"
+      - "crimsonessentials.near"
+
+  admin:
+    prefix: "&#FF6B35[ᴀᴅᴍɪɴ] "
+    weight: 90
+    inheritance: ["riftlord"]
+    permissions:
+      - "crimsoncore.admin"
+      - "crimsoncore.clearlag"
+      - "crimsoncore.announce"
+      - "crimsoncore.lobby.bypass"
+      - "crimsonessentials.kick"
+      - "crimsonessentials.mute"
+      - "crimsonessentials.unmute"
+      - "crimsonessentials.jail"
+      - "crimsonessentials.ban"
+      - "crimsonessentials.tempban"
+      - "crimsonessentials.unban"
+      - "crimsonessentials.vanish"
+      - "crimsonessentials.invsee"
+      - "crimsonessentials.tp"
+      - "crimsonessentials.tphere"
+      - "crimsonessentials.eco"
+      - "crimsonessentials.setspawn"
+      - "crimsonessentials.setwarp"
+      - "crimsonessentials.delwarp"
+      - "crimsonessentials.setjail"
+      - "crimsonessentials.createkit"
+      - "crimsonessentials.gamemode"
+      - "crimsonessentials.god"
+      - "crimsonessentials.heal"
+      - "crimsonessentials.feed"
+      - "crimsonessentials.clear"
+      - "crimsonessentials.speed"
+      - "crimsonessentials.signs.create"
+      - "crimsonessentials.bypass.warmup"
+      - "crimsonessentials.seen"
+      - "crimsonessentials.whois"
+
+  owner:
+    prefix: "&#FF1E42&l[ᴏᴡɴᴇʀ] &r"
+    weight: 100
+    inheritance: ["admin"]
+    permissions:
+      - "crimsoncore.*"
+      - "crimsonessentials.*"
